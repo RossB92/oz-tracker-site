@@ -1,0 +1,3202 @@
+{
+  "fetchedAt": "2026-12-26T17:55:15.016265+00:00",
+  "maxPrice": 400000,
+  "count": 64,
+  "inOpportunityZoneCount": 64,
+  "listings": [
+    {
+      "id": "15th-St-N,-Columbus,-MS-39701",
+      "address": "15th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.501914,
+      "longitude": -88.416666,
+      "price": 6900,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Land",
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": null,
+      "yearBuilt": null,
+      "listedDate": "2026-01-09T00:00:00.000Z",
+      "daysOnMarket": 352,
+      "lotSize": 7975,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Stephanie Jones",
+        "phone": "6628890164",
+        "email": "stephanie.jones@remax.net"
+      },
+      "listingOffice": {
+        "name": "Remax Partners",
+        "phone": "8004321262",
+        "email": "michael.davis@remax.net",
+        "website": "movingthegoldentriangle.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-34",
+      "history": [
+        {
+          "date": "2024-03-21",
+          "event": "Sale Listing",
+          "price": 7500,
+          "daysOnMarket": 200
+        },
+        {
+          "date": "2024-11-11",
+          "event": "Sale Listing",
+          "price": 7500,
+          "daysOnMarket": 238
+        },
+        {
+          "date": "2026-01-09",
+          "event": "Sale Listing",
+          "price": 6900,
+          "daysOnMarket": 352
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "406-3rd-St-N,-Columbus,-MS-39701",
+      "address": "406 3rd St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.498336,
+      "longitude": -88.431023,
+      "price": 295000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 4.5,
+      "squareFootage": 3368,
+      "yearBuilt": 1840,
+      "listedDate": "2026-02-17T00:00:00.000Z",
+      "daysOnMarket": 313,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Nadia Dale Colom",
+        "phone": "6622956355",
+        "email": "ncolom@innovationswr.com"
+      },
+      "listingOffice": {
+        "name": "JONES EXPANSION GROUP, LLC",
+        "phone": "6625743062",
+        "email": "williejc21@gmail.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-348",
+      "history": [
+        {
+          "date": "2026-02-17",
+          "event": "Sale Listing",
+          "price": 295000,
+          "daysOnMarket": 313
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "1000-10th-St-N,-Columbus,-MS-39701",
+      "address": "1000 10th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.505661,
+      "longitude": -88.423279,
+      "price": 335000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 2979,
+      "yearBuilt": 1835,
+      "listedDate": "2026-04-20T00:00:00.000Z",
+      "daysOnMarket": 251,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Sheri Lipsey",
+        "phone": "6625491354",
+        "email": "sherilipsey@gmail.com",
+        "website": "www.sherilipsey.com"
+      },
+      "listingOffice": {
+        "name": "TRUE REAL ESTATE LLC",
+        "phone": "6622066577",
+        "email": "trueprop26@gmail.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-882",
+      "history": [
+        {
+          "date": "2026-04-20",
+          "event": "Sale Listing",
+          "price": 335000,
+          "daysOnMarket": 251
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "705-N-19th-Ave,-Columbus,-MS-39701",
+      "address": "705 N 19th Ave, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.515379,
+      "longitude": -88.422179,
+      "price": 245000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 2026,
+      "yearBuilt": 1965,
+      "listedDate": "2026-06-09T00:00:00.000Z",
+      "daysOnMarket": 201,
+      "lotSize": 14810,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Colby Shaw",
+        "phone": "6623281150",
+        "email": "colby.shaw@myclpu.com",
+        "website": "http://www.colbyshaw.com/"
+      },
+      "listingOffice": {
+        "name": "CRYE-LEIKE PROPERTIES UNLIMITED",
+        "phone": "6623281150",
+        "email": "gingercorbell65@gmail.com",
+        "website": "http://www.crye-leike.com/franchises/about.php"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1280",
+      "history": [
+        {
+          "date": "2026-06-09",
+          "event": "Sale Listing",
+          "price": 245000,
+          "daysOnMarket": 201
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "806-3rd-Ave-N,-Columbus,-MS-39701",
+      "address": "806 3rd Ave N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.497677,
+      "longitude": -88.424604,
+      "price": 269999,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 3000,
+      "yearBuilt": 1854,
+      "listedDate": "2026-05-11T00:00:00.000Z",
+      "daysOnMarket": 230,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Colin Krieger",
+        "phone": "6623277705",
+        "email": "colinkrieger@remax.net",
+        "website": "http://www.329sold.com"
+      },
+      "listingOffice": {
+        "name": "Remax Partners",
+        "phone": "8004321262",
+        "email": "michael.davis@remax.net",
+        "website": "movingthegoldentriangle.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1057",
+      "history": [
+        {
+          "date": "2026-05-11",
+          "event": "Sale Listing",
+          "price": 269999,
+          "daysOnMarket": 230
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "1121-Park-Cir,-Columbus,-MS-39701",
+      "address": "1121 Park Cir, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.50949,
+      "longitude": -88.421248,
+      "price": 290000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 6,
+      "bathrooms": 3.5,
+      "squareFootage": 3005,
+      "yearBuilt": 1937,
+      "listedDate": "2026-06-12T00:00:00.000Z",
+      "daysOnMarket": 198,
+      "lotSize": 39640,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Megan Gibson",
+        "phone": "6623616453",
+        "email": "meg@hometownrealtyms.com",
+        "website": "https://www.hometownrealtyms.com"
+      },
+      "listingOffice": {
+        "name": "Hometown Realty (BOF)",
+        "phone": "6625701051",
+        "email": "info@hometownrealtyms.com",
+        "website": "http://www.hometownrealtyms.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1319",
+      "history": [
+        {
+          "date": "2026-06-12",
+          "event": "Sale Listing",
+          "price": 290000,
+          "daysOnMarket": 198
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "1001-10th-St-N,-Columbus,-MS-39701",
+      "address": "1001 10th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.505324,
+      "longitude": -88.424231,
+      "price": 299000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 4500,
+      "yearBuilt": 1900,
+      "listedDate": "2026-08-17T00:00:00.000Z",
+      "daysOnMarket": 132,
+      "lotSize": 30225,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Courtney Paige Glassic",
+        "phone": "4245274242",
+        "email": "courtney@buystarkville.com",
+        "website": "buystarkville.com"
+      },
+      "listingOffice": {
+        "name": "SANDERS REAL ESTATE GROUP, LLC",
+        "phone": "8502794332",
+        "email": "williamsandersrealty@gmail.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1862",
+      "history": [
+        {
+          "date": "2024-09-03",
+          "event": "Sale Listing",
+          "price": 325000,
+          "daysOnMarket": 121
+        },
+        {
+          "date": "2025-05-13",
+          "event": "Sale Listing",
+          "price": 324999,
+          "daysOnMarket": 431
+        },
+        {
+          "date": "2026-08-17",
+          "event": "Sale Listing",
+          "price": 299000,
+          "daysOnMarket": 132
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "201-Mccrary-Dr,-Columbus,-MS-39702",
+      "address": "201 Mccrary Dr, Columbus, MS 39702",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39702",
+      "county": "Lowndes",
+      "latitude": 33.49231,
+      "longitude": -88.384638,
+      "price": 149999,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1772,
+      "yearBuilt": 1975,
+      "listedDate": "2026-08-04T00:00:00.000Z",
+      "daysOnMarket": 145,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Zoe Essick",
+        "phone": "6625491959",
+        "email": "zoessick@gmail.com"
+      },
+      "listingOffice": {
+        "name": "LEGACY REAL ESTATE GROUP",
+        "phone": "6628895544",
+        "email": "kaleena@legacyrealestateagent.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1746",
+      "history": [
+        {
+          "date": "2026-01-17",
+          "event": "Sale Listing",
+          "price": 159900,
+          "daysOnMarket": 197
+        },
+        {
+          "date": "2026-08-04",
+          "event": "Sale Listing",
+          "price": 149999,
+          "daysOnMarket": 145
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000600",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 155000,
+        "to": 149999,
+        "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "1409-3rd-Ave-N,-Columbus,-MS-39701",
+      "address": "1409 3rd Ave N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.499221,
+      "longitude": -88.417262,
+      "price": 174900,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1744,
+      "yearBuilt": 1972,
+      "listedDate": "2026-06-29T00:00:00.000Z",
+      "daysOnMarket": 181,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Phillip Livingston",
+        "phone": "6623619704",
+        "email": "phillip.livingston@clpu.com",
+        "website": "https://www.thelivingstongroupclpu.com/"
+      },
+      "listingOffice": {
+        "name": "CRYE-LEIKE PROPERTIES UNLIMITED",
+        "phone": "6623281150",
+        "email": "gingercorbell65@gmail.com",
+        "website": "http://www.crye-leike.com/franchises/about.php"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1447",
+      "history": [
+        {
+          "date": "2026-06-29",
+          "event": "Sale Listing",
+          "price": 174900,
+          "daysOnMarket": 181
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 175900,
+        "to": 174900,
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "id": "920-6th-Ave-N,-Columbus,-MS-39701",
+      "address": "920 6th Ave N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.500736,
+      "longitude": -88.42336,
+      "price": 222000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1926,
+      "yearBuilt": 1899,
+      "listedDate": "2026-07-23T00:00:00.000Z",
+      "daysOnMarket": 157,
+      "lotSize": 14810,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Colin Krieger",
+        "phone": "6623277705",
+        "email": "colinkrieger@remax.net",
+        "website": "http://www.329sold.com"
+      },
+      "listingOffice": {
+        "name": "Remax Partners",
+        "phone": "8004321262",
+        "email": "michael.davis@remax.net",
+        "website": "movingthegoldentriangle.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1638",
+      "history": [
+        {
+          "date": "2026-07-23",
+          "event": "Sale Listing",
+          "price": 222000,
+          "daysOnMarket": 157
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-12-12",
+      "lastPriceChange": null
+    },
+    {
+      "id": "2600-Pin-Oak-Dr,-Starkville,-MS-39759",
+      "address": "2600 Pin Oak Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.45421,
+      "longitude": -88.842414,
+      "price": 220000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1380,
+      "yearBuilt": null,
+      "listedDate": "2026-04-02T00:00:00.000Z",
+      "daysOnMarket": 269,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Amanda Edwards",
+        "phone": "6623122599",
+        "email": "amanda@amandaedwards.net"
+      },
+      "listingOffice": {
+        "name": "STARKVILLE PROPERTIES",
+        "phone": "6623240037",
+        "email": "homes@starkvillepropertiesms.com",
+        "website": "http://www.starkvillepropertiesms.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-724",
+      "history": [
+        {
+          "date": "2026-04-02",
+          "event": "Sale Listing",
+          "price": 220000,
+          "daysOnMarket": 269
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-12-18",
+      "lastPriceChange": null
+    },
+    {
+      "id": "525-Whitfield-St,-Starkville,-MS-39759",
+      "address": "525 Whitfield St, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.460013,
+      "longitude": -88.826957,
+      "price": 240000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1484,
+      "yearBuilt": 1917,
+      "listedDate": "2026-06-26T00:00:00.000Z",
+      "daysOnMarket": 184,
+      "lotSize": 5426,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Courtney Chesnut",
+        "phone": "6626171730",
+        "email": "courtney@dreamteamms.com"
+      },
+      "listingOffice": {
+        "name": "ERA TOWN & CAMPUS REALTY",
+        "phone": "6626156077",
+        "email": "office@erastarkville.com",
+        "website": "http://www.erastarkville.com/"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1429",
+      "history": [
+        {
+          "date": "2026-06-26",
+          "event": "Sale Listing",
+          "price": 240000,
+          "daysOnMarket": 184
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "100-Nathan-Hale-Dr,-Starkville,-MS-39759",
+      "address": "100 Nathan Hale Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.454999,
+      "longitude": -88.834185,
+      "price": 302000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1515,
+      "yearBuilt": 1980,
+      "listedDate": "2026-06-26T00:00:00.000Z",
+      "daysOnMarket": 184,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Reginald Willis",
+        "phone": "6626943330",
+        "email": "reginaldw@msbossrealty.com"
+      },
+      "listingOffice": {
+        "name": "B.O.S.S. Realty",
+        "phone": "6629022677",
+        "email": "ashleym@msbossrealty.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1422",
+      "history": [
+        {
+          "date": "2026-06-26",
+          "event": "Sale Listing",
+          "price": 302000,
+          "daysOnMarket": 184
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "24-Lakes-Blvd,-Starkville,-MS-39759",
+      "address": "24 Lakes Blvd, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.458272,
+      "longitude": -88.831396,
+      "price": 399500,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "squareFootage": 2160,
+      "yearBuilt": 2004,
+      "listedDate": "2026-07-23T00:00:00.000Z",
+      "daysOnMarket": 157,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Stephanie Arnett",
+        "phone": "6622687928",
+        "email": "stephanie@mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "EPIQUE REALTY (BOF)",
+        "phone": "6017446454",
+        "email": "msbroker@epiquerealty.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1644",
+      "history": [
+        {
+          "date": "2026-07-23",
+          "event": "Sale Listing",
+          "price": 399500,
+          "daysOnMarket": 157
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "129-Curtis-Cir,-Starkville,-MS-39759",
+      "address": "129 Curtis Cir, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.458902,
+      "longitude": -88.830152,
+      "price": 175000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "squareFootage": 860,
+      "yearBuilt": 1999,
+      "listedDate": "2026-06-10T00:00:00.000Z",
+      "daysOnMarket": 200,
+      "lotSize": 12632,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Megan Gibson",
+        "phone": "6623616453",
+        "email": "meg@hometownrealtyms.com",
+        "website": "https://www.hometownrealtyms.com"
+      },
+      "listingOffice": {
+        "name": "Hometown Realty (BOF)",
+        "phone": "6625701051",
+        "email": "info@hometownrealtyms.com",
+        "website": "http://www.hometownrealtyms.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1289",
+      "history": [
+        {
+          "date": "2026-06-10",
+          "event": "Sale Listing",
+          "price": 175000,
+          "daysOnMarket": 200
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "510-Spruce-Ln,-Starkville,-MS-39759",
+      "address": "510 Spruce Ln, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.456018,
+      "longitude": -88.83913,
+      "price": 320000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1648,
+      "yearBuilt": 1973,
+      "listedDate": "2026-08-04T00:00:00.000Z",
+      "daysOnMarket": 145,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Michelle Mcgill",
+        "phone": "6622517417",
+        "email": "michellemcgill@themcgillgroup.ms",
+        "website": "https://www.themcgillgroup.ms"
+      },
+      "listingOffice": {
+        "name": "Real Broker, LLC - MS",
+        "phone": "2284715211",
+        "email": "msbroker@therealbrokerage.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1740",
+      "history": [
+        {
+          "date": "2026-08-04",
+          "event": "Sale Listing",
+          "price": 320000,
+          "daysOnMarket": 145
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "Lakewood-Dr,-Starkville,-MS-39759",
+      "address": "Lakewood Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.464715,
+      "longitude": -88.782369,
+      "price": 250000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Land",
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": null,
+      "yearBuilt": null,
+      "listedDate": "2026-08-07T00:00:00.000Z",
+      "daysOnMarket": 142,
+      "lotSize": 165528,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Rebecca Kraker",
+        "phone": "6625525384",
+        "email": "rebeccakraker@gmail.com"
+      },
+      "listingOffice": {
+        "name": "McBride & Co. Real Estate",
+        "phone": "6623411000",
+        "email": "audrey@audreymcbride.com",
+        "website": "http://www.mcbrideandco.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1779",
+      "history": [
+        {
+          "date": "2026-08-07",
+          "event": "Sale Listing",
+          "price": 250000,
+          "daysOnMarket": 142
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "2704-Maple-Dr,-Starkville,-MS-39759",
+      "address": "2704 Maple Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.451353,
+      "longitude": -88.844829,
+      "price": 255000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1926,
+      "yearBuilt": 1970,
+      "listedDate": "2026-08-31T00:00:00.000Z",
+      "daysOnMarket": 118,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Laura Mims Williams",
+        "phone": "6622992496",
+        "email": "laura@overstreetproperties.com"
+      },
+      "listingOffice": {
+        "name": "OVERSTREET PROPERTIES, LLC",
+        "phone": "6627697390",
+        "email": "kane@overstreetproperties.com",
+        "website": "www.overstreetproperties.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1976",
+      "history": [
+        {
+          "date": "2026-08-31",
+          "event": "Sale Listing",
+          "price": 255000,
+          "daysOnMarket": 118
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "2600-Redbud-Dr,-Starkville,-MS-39759",
+      "address": "2600 Redbud Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.453072,
+      "longitude": -88.842905,
+      "price": 255000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 1800,
+      "yearBuilt": 1967,
+      "listedDate": "2026-07-02T00:00:00.000Z",
+      "daysOnMarket": 178,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Alanna Bledsoe",
+        "phone": "6624885319",
+        "email": "ambledsoe1@yahoo.com"
+      },
+      "listingOffice": {
+        "name": "BLEDSOE REALTY",
+        "phone": "6624885319",
+        "email": "ambledsoe1@yahoo.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1474",
+      "history": [
+        {
+          "date": "2026-07-02",
+          "event": "Sale Listing",
+          "price": 255000,
+          "daysOnMarket": 178
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 260000,
+        "to": 255000,
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "id": "1900-Patton-Dr,-Starkville,-MS-39759",
+      "address": "1900 Patton Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.455534,
+      "longitude": -88.832105,
+      "price": 234000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 1666,
+      "yearBuilt": 1967,
+      "listedDate": "2026-09-11T00:00:00.000Z",
+      "daysOnMarket": 107,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Audrey Mcbride",
+        "phone": "6623411000",
+        "email": "audrey@audreymcbride.com",
+        "website": "http://www.mcbrideandco.com"
+      },
+      "listingOffice": {
+        "name": "McBride & Co. Real Estate",
+        "phone": "6623411000",
+        "email": "audrey@audreymcbride.com",
+        "website": "http://www.mcbrideandco.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2069",
+      "history": [
+        {
+          "date": "2026-09-11",
+          "event": "Sale Listing",
+          "price": 234000,
+          "daysOnMarket": 107
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "509-University-Dr,-Apt-406,-Starkville,-MS-39759",
+      "address": "509 University Dr, Apt 406, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.463593,
+      "longitude": -88.807616,
+      "price": 399000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFootage": 753,
+      "yearBuilt": 2020,
+      "listedDate": "2026-08-28T00:00:00.000Z",
+      "daysOnMarket": 121,
+      "lotSize": null,
+      "hoaFee": 300,
+      "listingAgent": {
+        "name": "Reta Doughty",
+        "phone": "6623210191",
+        "email": "redoughty@comcast.net",
+        "website": "http://www.pinnaclerealtycompany.com"
+      },
+      "listingOffice": {
+        "name": "PINNACLE REALTY, LLC",
+        "phone": "6622662006",
+        "email": "natgrubbs@comcast.net"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1959",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "event": "Sale Listing",
+          "price": 399000,
+          "daysOnMarket": 121
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "200-Setter-Ln,-Starkville,-MS-39759",
+      "address": "200 Setter Ln, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.47213,
+      "longitude": -88.801201,
+      "price": 390000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 2580,
+      "yearBuilt": 1980,
+      "listedDate": "2026-08-07T00:00:00.000Z",
+      "daysOnMarket": 142,
+      "lotSize": 17424,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Dalton Dewberry",
+        "phone": "6623389288",
+        "email": "dewberryd@buysreg.com"
+      },
+      "listingOffice": {
+        "name": "STARKVILLE REAL ESTATE GROUP LLC",
+        "phone": "6628887734",
+        "email": "office@buysreg.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1778",
+      "history": [
+        {
+          "date": "2026-08-07",
+          "event": "Sale Listing",
+          "price": 390000,
+          "daysOnMarket": 142
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "77-Choctaw-Rd,-Starkville,-MS-39759",
+      "address": "77 Choctaw Rd, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.486039,
+      "longitude": -88.824429,
+      "price": 210000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "squareFootage": 2311,
+      "yearBuilt": 1975,
+      "listedDate": "2026-08-24T00:00:00.000Z",
+      "daysOnMarket": 125,
+      "lotSize": 16988,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Melissa Vaughn",
+        "phone": "8008980438",
+        "email": "tenhetrealestate@bellsouth.net"
+      },
+      "listingOffice": {
+        "name": "TENHET REAL ESTATE",
+        "phone": "8008980438",
+        "email": "tenhetrealestate@bellsouth.net",
+        "website": "www.tenhetrealestate.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1934",
+      "history": [
+        {
+          "date": "2026-08-24",
+          "event": "Sale Listing",
+          "price": 210000,
+          "daysOnMarket": 125
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 221000,
+        "to": 210000,
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "127-Josey-Ave,-Starkville,-MS-39759",
+      "address": "127 Josey Ave, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.455835,
+      "longitude": -88.825041,
+      "price": 185000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "squareFootage": 901,
+      "yearBuilt": 1958,
+      "listedDate": "2026-09-08T00:00:00.000Z",
+      "daysOnMarket": 110,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Michelle Mcgill",
+        "phone": "6622517417",
+        "email": "michellemcgill@themcgillgroup.ms",
+        "website": "https://www.themcgillgroup.ms"
+      },
+      "listingOffice": {
+        "name": "Real Broker, LLC - MS",
+        "phone": "2284715211",
+        "email": "msbroker@therealbrokerage.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2046",
+      "history": [
+        {
+          "date": "2026-09-08",
+          "event": "Sale Listing",
+          "price": 185000,
+          "daysOnMarket": 110
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "105-Bridle-Path,-Starkville,-MS-39759",
+      "address": "105 Bridle Path, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.483331,
+      "longitude": -88.81612,
+      "price": 359900,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 2481,
+      "yearBuilt": 1960,
+      "listedDate": "2026-08-28T00:00:00.000Z",
+      "daysOnMarket": 121,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Brandon Shaw",
+        "phone": "2057123273",
+        "email": "brandon.shaw@myclpu.com",
+        "website": "http://brandonshawsells.com/"
+      },
+      "listingOffice": {
+        "name": "CRYE-LEIKE PROPERTIES UNLIMITED",
+        "phone": "6623281150",
+        "email": "gingercorbell65@gmail.com",
+        "website": "http://www.crye-leike.com/franchises/about.php"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-1963",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "event": "Sale Listing",
+          "price": 359900,
+          "daysOnMarket": 121
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "202-Rosewood-Dr,-Starkville,-MS-39759",
+      "address": "202 Rosewood Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.458426,
+      "longitude": -88.840726,
+      "price": 262000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1812,
+      "yearBuilt": 1970,
+      "listedDate": "2026-09-07T00:00:00.000Z",
+      "daysOnMarket": 111,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Leigh Ann Evans",
+        "phone": "6624189785",
+        "email": "leighannevans247@gmail.com",
+        "website": "www.sellingstarkville.com"
+      },
+      "listingOffice": {
+        "name": "CAROLE GASTON REALTY",
+        "phone": "6627694053",
+        "email": "cgaston0917@yahoo.com",
+        "website": "www.carolegastonrealty.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2037",
+      "history": [
+        {
+          "date": "2026-09-07",
+          "event": "Sale Listing",
+          "price": 262000,
+          "daysOnMarket": 111
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "311-Scales-St,-Starkville,-MS-39759",
+      "address": "311 Scales St, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.457886,
+      "longitude": -88.823647,
+      "price": 305000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1578,
+      "yearBuilt": 1950,
+      "listedDate": "2026-09-03T00:00:00.000Z",
+      "daysOnMarket": 115,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Tricia Buckner",
+        "phone": "6624182128",
+        "email": "triciabuckner4@gmail.com"
+      },
+      "listingOffice": {
+        "name": "OVERSTREET PROPERTIES, LLC",
+        "phone": "6627697390",
+        "email": "kane@overstreetproperties.com",
+        "website": "www.overstreetproperties.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2021",
+      "history": [
+        {
+          "date": "2026-09-03",
+          "event": "Sale Listing",
+          "price": 305000,
+          "daysOnMarket": 115
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "129-Josey-Ave,-Starkville,-MS-39759",
+      "address": "129 Josey Ave, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.455715,
+      "longitude": -88.825221,
+      "price": 179000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 1420,
+      "yearBuilt": 1956,
+      "listedDate": "2026-09-12T00:00:00.000Z",
+      "daysOnMarket": 106,
+      "lotSize": 8712,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Nathan Smith",
+        "phone": "6019779411",
+        "email": "nathansmith76@gmail.com"
+      },
+      "listingOffice": {
+        "name": "PURSUIT PROPERTIES OF MS",
+        "phone": "6016674007",
+        "email": "shelley@realpursuit.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2084",
+      "history": [
+        {
+          "date": "2026-09-12",
+          "event": "Sale Listing",
+          "price": 179000,
+          "daysOnMarket": 106
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-22",
+      "lastPriceChange": {
+        "from": 189000,
+        "to": 179000,
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "id": "1428-6th-St-N,-Columbus,-MS-39701",
+      "address": "1428 6th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.511345,
+      "longitude": -88.426164,
+      "price": 199900,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 1481,
+      "yearBuilt": 1966,
+      "listedDate": "2026-09-25T00:00:00.000Z",
+      "daysOnMarket": 93,
+      "lotSize": 14810,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Terrell Thomas",
+        "phone": "6626615133",
+        "email": "realtorbthomas@yahoo.com"
+      },
+      "listingOffice": {
+        "name": "REGENT REAL ESTATE GROUP LLC",
+        "phone": "6623287600",
+        "email": "terrellthomas.goldentriangle@yahoo.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2206",
+      "history": [
+        {
+          "date": "2026-09-25",
+          "event": "Sale Listing",
+          "price": 199900,
+          "daysOnMarket": 93
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "2005-Hidden-Valley-Dr,-Columbus,-MS-39701",
+      "address": "2005 Hidden Valley Dr, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.516789,
+      "longitude": -88.420949,
+      "price": 221900,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "squareFootage": 3900,
+      "yearBuilt": 2001,
+      "listedDate": "2026-09-09T00:00:00.000Z",
+      "daysOnMarket": 109,
+      "lotSize": 18480,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Willie Tyrone Jones",
+        "phone": "6625701981",
+        "email": "williejc21@gmail.com"
+      },
+      "listingOffice": {
+        "name": "JONES EXPANSION GROUP, LLC",
+        "phone": "6625743062",
+        "email": "williejc21@gmail.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2055",
+      "history": [
+        {
+          "date": "2024-09-17",
+          "event": "Sale Listing",
+          "price": 364900,
+          "daysOnMarket": 207
+        },
+        {
+          "date": "2026-02-17",
+          "event": "Sale Listing",
+          "price": 244900,
+          "daysOnMarket": 181
+        },
+        {
+          "date": "2026-09-09",
+          "event": "Sale Listing",
+          "price": 221900,
+          "daysOnMarket": 109
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-12-02",
+      "lastPriceChange": null
+    },
+    {
+      "id": "1102-7th-St-N,-Columbus,-MS-39701",
+      "address": "1102 7th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.506449,
+      "longitude": -88.425693,
+      "price": 349000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "squareFootage": 4282,
+      "yearBuilt": 1950,
+      "listedDate": "2026-09-14T00:00:00.000Z",
+      "daysOnMarket": 104,
+      "lotSize": 76230,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Heather Madison",
+        "phone": "6014169959",
+        "email": "heathermadison82@gmail.com"
+      },
+      "listingOffice": {
+        "name": "Hometown Realty (BOF)",
+        "phone": "6625701051",
+        "email": "info@hometownrealtyms.com",
+        "website": "http://www.hometownrealtyms.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2105",
+      "history": [
+        {
+          "date": "2026-09-14",
+          "event": "Sale Listing",
+          "price": 349000,
+          "daysOnMarket": 104
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 389900,
+        "to": 349000,
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "id": "707-N-19th-Ave,-Columbus,-MS-39701",
+      "address": "707 N 19th Ave, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.515344,
+      "longitude": -88.421851,
+      "price": 194500,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 2330,
+      "yearBuilt": 1965,
+      "listedDate": "2026-09-18T00:00:00.000Z",
+      "daysOnMarket": 100,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Colin Krieger",
+        "phone": "6623277705",
+        "email": "colinkrieger@remax.net",
+        "website": "http://www.329sold.com"
+      },
+      "listingOffice": {
+        "name": "Remax Partners",
+        "phone": "8004321262",
+        "email": "michael.davis@remax.net",
+        "website": "movingthegoldentriangle.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2153",
+      "history": [
+        {
+          "date": "2026-09-18",
+          "event": "Sale Listing",
+          "price": 194500,
+          "daysOnMarket": 100
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "126-King-St,-Columbus,-MS-39702",
+      "address": "126 King St, Columbus, MS 39702",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39702",
+      "county": "Lowndes",
+      "latitude": 33.494836,
+      "longitude": -88.386616,
+      "price": 129800,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "squareFootage": 960,
+      "yearBuilt": 1968,
+      "listedDate": "2026-09-24T00:00:00.000Z",
+      "daysOnMarket": 94,
+      "lotSize": 10890,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Jerome Stephenson",
+        "phone": "6623612084",
+        "email": "jerome.stephenson@myclpu.com",
+        "website": "http://jeromestephenson.com"
+      },
+      "listingOffice": {
+        "name": "CRYE-LEIKE PROPERTIES UNLIMITED",
+        "phone": "6623281150",
+        "email": "gingercorbell65@gmail.com",
+        "website": "http://www.crye-leike.com/franchises/about.php"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2193",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "event": "Sale Listing",
+          "price": 129800,
+          "daysOnMarket": 94
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000600",
+      "source": "rentcast",
+      "firstSeen": "2026-12-21",
+      "lastPriceChange": null
+    },
+    {
+      "id": "309-Vance-St,-Columbus,-MS-39702",
+      "address": "309 Vance St, Columbus, MS 39702",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39702",
+      "county": "Lowndes",
+      "latitude": 33.490538,
+      "longitude": -88.383937,
+      "price": 149999,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 1.5,
+      "squareFootage": 1350,
+      "yearBuilt": 1975,
+      "listedDate": "2026-09-24T00:00:00.000Z",
+      "daysOnMarket": 94,
+      "lotSize": 12460,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Heather Madison",
+        "phone": "6014169959",
+        "email": "heathermadison82@gmail.com"
+      },
+      "listingOffice": {
+        "name": "Hometown Realty (BOF)",
+        "phone": "6625701051",
+        "email": "info@hometownrealtyms.com",
+        "website": "http://www.hometownrealtyms.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2195",
+      "history": [
+        {
+          "date": "2025-04-15",
+          "event": "Sale Listing",
+          "price": 90000,
+          "daysOnMarket": 216
+        },
+        {
+          "date": "2026-09-24",
+          "event": "Sale Listing",
+          "price": 149999,
+          "daysOnMarket": 94
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000600",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 154500,
+        "to": 149999,
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "711-11th-St-N,-Columbus,-MS-39701",
+      "address": "711 11th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.502681,
+      "longitude": -88.422404,
+      "price": 178888,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1920,
+      "yearBuilt": 1940,
+      "listedDate": "2026-10-01T00:00:00.000Z",
+      "daysOnMarket": 87,
+      "lotSize": 9148,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Paige Rabun",
+        "phone": "6625823288",
+        "email": "prabun21@gmail.com"
+      },
+      "listingOffice": {
+        "name": "TRUE REAL ESTATE LLC",
+        "phone": "6622066577",
+        "email": "trueprop26@gmail.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2250",
+      "history": [
+        {
+          "date": "2026-03-25",
+          "event": "Sale Listing",
+          "price": 70000,
+          "daysOnMarket": 30
+        },
+        {
+          "date": "2026-10-01",
+          "event": "Sale Listing",
+          "price": 178888,
+          "daysOnMarket": 87
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 199999,
+        "to": 178888,
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "1720-Forrest-Hill-Dr,-Columbus,-MS-39701",
+      "address": "1720 Forrest Hill Dr, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.51333,
+      "longitude": -88.420684,
+      "price": 71000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 2326,
+      "yearBuilt": 1970,
+      "listedDate": "2026-10-14T00:00:00.000Z",
+      "daysOnMarket": 74,
+      "lotSize": 17482,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Michael Davis",
+        "phone": "6623277705",
+        "email": "michael.davis@remax.net",
+        "website": "http://www.searchmyproperties.com"
+      },
+      "listingOffice": {
+        "name": "Remax Partners",
+        "phone": "8004321262",
+        "email": "michael.davis@remax.net",
+        "website": "movingthegoldentriangle.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2352",
+      "history": [
+        {
+          "date": "2026-01-28",
+          "event": "Sale Listing",
+          "price": 84000,
+          "daysOnMarket": 238
+        },
+        {
+          "date": "2026-10-14",
+          "event": "Sale Listing",
+          "price": 71000,
+          "daysOnMarket": 74
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-12-20",
+      "lastPriceChange": null
+    },
+    {
+      "id": "614-15th-St-N,-Columbus,-MS-39701",
+      "address": "614 15th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.502459,
+      "longitude": -88.416765,
+      "price": 75000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1260,
+      "yearBuilt": 1940,
+      "listedDate": "2026-11-30T00:00:00.000Z",
+      "daysOnMarket": 27,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Shannon Cockrell",
+        "phone": "6623612006",
+        "email": "scockrell@erastarkville.com",
+        "website": "https://shannonsells.sites.erarealestate.com/"
+      },
+      "listingOffice": {
+        "name": "ERA TOWN & CAMPUS REALTY (COL)",
+        "phone": "6626156077",
+        "email": "jerome.nettles@erastarkville.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2644",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "event": "Sale Listing",
+          "price": 75000,
+          "daysOnMarket": 27
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-12-02",
+      "lastPriceChange": null
+    },
+    {
+      "id": "1516-Forrest-Hill-Dr,-Columbus,-MS-39701",
+      "address": "1516 Forrest Hill Dr, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.51169,
+      "longitude": -88.420695,
+      "price": 344900,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 5,
+      "bathrooms": 3.5,
+      "squareFootage": 3073,
+      "yearBuilt": 1989,
+      "listedDate": "2026-10-27T00:00:00.000Z",
+      "daysOnMarket": 61,
+      "lotSize": 23522,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Patton Whitten",
+        "phone": "6623278596",
+        "email": "pwhitten@dorishardy.com"
+      },
+      "listingOffice": {
+        "name": "Century 21 Doris Hardy & Associates, Llc",
+        "phone": "6623278596",
+        "email": "dhardy@dorishardy.com",
+        "website": "http://www.dorishardy.com/"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2444",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "event": "Sale Listing",
+          "price": 344900,
+          "daysOnMarket": 61
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-12-08",
+      "lastPriceChange": null
+    },
+    {
+      "id": "912-2nd-Ave-N,-Columbus,-MS-39701",
+      "address": "912 2nd Ave N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.49685,
+      "longitude": -88.422681,
+      "price": 175000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1520,
+      "yearBuilt": 1965,
+      "listedDate": "2026-10-16T00:00:00.000Z",
+      "daysOnMarket": 72,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Michelle Livingston",
+        "phone": "6622519160",
+        "email": "michelle.livingston@myclpu.com",
+        "website": "https://www.thelivingstongroupclpu.com/"
+      },
+      "listingOffice": {
+        "name": "CRYE-LEIKE PROPERTIES UNLIMITED",
+        "phone": "6623281150",
+        "email": "gingercorbell65@gmail.com",
+        "website": "http://www.crye-leike.com/franchises/about.php"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2366",
+      "history": [
+        {
+          "date": "2026-10-16",
+          "event": "Sale Listing",
+          "price": 175000,
+          "daysOnMarket": 72
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "411-Winterset-Dr,-Columbus,-MS-39702",
+      "address": "411 Winterset Dr, Columbus, MS 39702",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39702",
+      "county": "Lowndes",
+      "latitude": 33.49045,
+      "longitude": -88.374199,
+      "price": 94900,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 1.5,
+      "squareFootage": 1754,
+      "yearBuilt": 1980,
+      "listedDate": "2026-12-06T00:00:00.000Z",
+      "daysOnMarket": 21,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Michael Anderson, Buyer's Agent",
+        "phone": "6623642209",
+        "email": "michael.anderson@crye-leike.com",
+        "website": "http://www.michaelandersonrealtor.com/"
+      },
+      "listingOffice": {
+        "name": "CRYE-LEIKE PROPERTIES UNLIMITED",
+        "phone": "6623281150",
+        "email": "gingercorbell65@gmail.com",
+        "website": "http://www.crye-leike.com/franchises/about.php"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2697",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "event": "Sale Listing",
+          "price": 94900,
+          "daysOnMarket": 21
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000600",
+      "source": "rentcast",
+      "firstSeen": "2026-12-08",
+      "lastPriceChange": null
+    },
+    {
+      "id": "1603-Forrest-Hill-Dr,-Columbus,-MS-39701",
+      "address": "1603 Forrest Hill Dr, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.512797,
+      "longitude": -88.42151,
+      "price": 330000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "squareFootage": 3246,
+      "yearBuilt": 1965,
+      "listedDate": "2026-12-01T00:00:00.000Z",
+      "daysOnMarket": 26,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Ashley Michelle Mcgregory",
+        "phone": "6623864383",
+        "email": "youragentashleym@gmail.com"
+      },
+      "listingOffice": {
+        "name": "B.O.S.S. Realty",
+        "phone": "6629022677",
+        "email": "ashleym@msbossrealty.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2656",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "event": "Sale Listing",
+          "price": 330000,
+          "daysOnMarket": 26
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-12-02",
+      "lastPriceChange": null
+    },
+    {
+      "id": "715-10th-St-N,-Columbus,-MS-39701",
+      "address": "715 10th St N, Columbus, MS 39701",
+      "city": "Columbus",
+      "state": "MS",
+      "zipCode": "39701",
+      "county": "Lowndes",
+      "latitude": 33.502619,
+      "longitude": -88.423642,
+      "price": 165000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 2120,
+      "yearBuilt": 1920,
+      "listedDate": "2026-12-11T00:00:00.000Z",
+      "daysOnMarket": 16,
+      "lotSize": 9750,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Fields Ferguson",
+        "phone": "6625461720",
+        "email": "fields@mississippimagnolia.com",
+        "website": "http://mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "MISSISSIPPI MAGNOLIA LLC",
+        "phone": "6625461769",
+        "email": "stephanie@starkvillelife.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2726",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "event": "Sale Listing",
+          "price": 165000,
+          "daysOnMarket": 16
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28087000902",
+      "source": "rentcast",
+      "firstSeen": "2026-12-12",
+      "lastPriceChange": null
+    },
+    {
+      "id": "105-Freeman-St,-Starkville,-MS-39759",
+      "address": "105 Freeman St, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.472421,
+      "longitude": -88.81686,
+      "price": 275000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 1435,
+      "yearBuilt": 1959,
+      "listedDate": "2026-09-15T00:00:00.000Z",
+      "daysOnMarket": 103,
+      "lotSize": 16000,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Jake Randolph",
+        "phone": "6623154976",
+        "email": "jake@jakerandolph.com"
+      },
+      "listingOffice": {
+        "name": "McBride & Co. Real Estate",
+        "phone": "6623411000",
+        "email": "audrey@audreymcbride.com",
+        "website": "http://www.mcbrideandco.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2110",
+      "history": [
+        {
+          "date": "2026-09-15",
+          "event": "Sale Listing",
+          "price": 275000,
+          "daysOnMarket": 103
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "403-Russell-St,-Unit-306,-Starkville,-MS-39759",
+      "address": "403 Russell St, Unit 306, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.459064,
+      "longitude": -88.805992,
+      "price": 399900,
+      "status": "Active",
+      "listingType": "New Construction",
+      "propertyType": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFootage": 700,
+      "yearBuilt": 2025,
+      "listedDate": "2026-09-16T00:00:00.000Z",
+      "daysOnMarket": 102,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Kay Kennedy Regimbal",
+        "phone": "6625461769",
+        "email": "kay@mississippimagnolia.com",
+        "website": "http://www.mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "MISSISSIPPI MAGNOLIA LLC",
+        "phone": "6625461769",
+        "email": "stephanie@starkvillelife.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2120",
+      "history": [
+        {
+          "date": "2026-09-16",
+          "event": "Sale Listing",
+          "price": 399900,
+          "daysOnMarket": 102
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "709-Ponderosa-Dr,-Starkville,-MS-39759",
+      "address": "709 Ponderosa Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.452261,
+      "longitude": -88.841453,
+      "price": 295000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 1785,
+      "yearBuilt": 1965,
+      "listedDate": "2026-09-15T00:00:00.000Z",
+      "daysOnMarket": 103,
+      "lotSize": 15750,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Jake Randolph",
+        "phone": "6623154976",
+        "email": "jake@jakerandolph.com"
+      },
+      "listingOffice": {
+        "name": "McBride & Co. Real Estate",
+        "phone": "6623411000",
+        "email": "audrey@audreymcbride.com",
+        "website": "http://www.mcbrideandco.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2111",
+      "history": [
+        {
+          "date": "2026-09-15",
+          "event": "Sale Listing",
+          "price": 295000,
+          "daysOnMarket": 103
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "403-Russell-St,-Unit-303,-Starkville,-MS-39759",
+      "address": "403 Russell St, Unit 303, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.459064,
+      "longitude": -88.805992,
+      "price": 399900,
+      "status": "Active",
+      "listingType": "New Construction",
+      "propertyType": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFootage": 700,
+      "yearBuilt": 2025,
+      "listedDate": "2026-09-15T00:00:00.000Z",
+      "daysOnMarket": 103,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Kay Kennedy Regimbal",
+        "phone": "6625461769",
+        "email": "kay@mississippimagnolia.com",
+        "website": "http://www.mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "MISSISSIPPI MAGNOLIA LLC",
+        "phone": "6625461769",
+        "email": "stephanie@starkvillelife.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2118",
+      "history": [
+        {
+          "date": "2026-09-15",
+          "event": "Sale Listing",
+          "price": 399900,
+          "daysOnMarket": 103
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "403-Russell-St,-Unit-307,-Starkville,-MS-39759",
+      "address": "403 Russell St, Unit 307, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.459064,
+      "longitude": -88.805992,
+      "price": 399900,
+      "status": "Active",
+      "listingType": "New Construction",
+      "propertyType": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFootage": 700,
+      "yearBuilt": 2025,
+      "listedDate": "2026-09-16T00:00:00.000Z",
+      "daysOnMarket": 102,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Kay Kennedy Regimbal",
+        "phone": "6625461769",
+        "email": "kay@mississippimagnolia.com",
+        "website": "http://www.mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "MISSISSIPPI MAGNOLIA LLC",
+        "phone": "6625461769",
+        "email": "stephanie@starkvillelife.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2123",
+      "history": [
+        {
+          "date": "2026-09-16",
+          "event": "Sale Listing",
+          "price": 399900,
+          "daysOnMarket": 102
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "11-Middleton-Ct,-Starkville,-MS-39759",
+      "address": "11 Middleton Ct, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.458032,
+      "longitude": -88.830322,
+      "price": 228500,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Townhouse",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 1672,
+      "yearBuilt": 1993,
+      "listedDate": "2026-09-18T00:00:00.000Z",
+      "daysOnMarket": 100,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Misty Patterson",
+        "phone": "6627699898",
+        "email": "shearblissma@yahoo.com"
+      },
+      "listingOffice": {
+        "name": "TENHET REAL ESTATE",
+        "phone": "8008980438",
+        "email": "tenhetrealestate@bellsouth.net",
+        "website": "www.tenhetrealestate.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2154",
+      "history": [
+        {
+          "date": "2026-09-18",
+          "event": "Sale Listing",
+          "price": 228500,
+          "daysOnMarket": 100
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": {
+        "from": 239000,
+        "to": 228500,
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "id": "6-Pontotoc-St,-Starkville,-MS-39759",
+      "address": "6 Pontotoc St, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.484883,
+      "longitude": -88.824454,
+      "price": 349799,
+      "status": "Active",
+      "listingType": "New Construction",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1508,
+      "yearBuilt": 2026,
+      "listedDate": "2026-10-02T00:00:00.000Z",
+      "daysOnMarket": 86,
+      "lotSize": 21780,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Leigh Perkins Davis",
+        "phone": "6627797853",
+        "email": "leigh@erastarkville.com",
+        "website": "leighperkinsdavis.sites.erarealestate.com"
+      },
+      "listingOffice": {
+        "name": "ERA TOWN & CAMPUS REALTY",
+        "phone": "6626156077",
+        "email": "office@erastarkville.com",
+        "website": "http://www.erastarkville.com/"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2254",
+      "history": [
+        {
+          "date": "2024-10-04",
+          "event": "Sale Listing",
+          "price": 34799,
+          "daysOnMarket": 312
+        },
+        {
+          "date": "2026-10-02",
+          "event": "Sale Listing",
+          "price": 349799,
+          "daysOnMarket": 86
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "403-Russell-St,-Lot-307,-Starkville,-MS-39759",
+      "address": "403 Russell St, Lot 307, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.459064,
+      "longitude": -88.805992,
+      "price": 399900,
+      "status": "Active",
+      "listingType": "New Construction",
+      "propertyType": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFootage": 700,
+      "yearBuilt": 2025,
+      "listedDate": "2026-10-02T00:00:00.000Z",
+      "daysOnMarket": 86,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Kay Kennedy Regimbal",
+        "phone": "6625461769",
+        "email": "kay@mississippimagnolia.com",
+        "website": "http://www.mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "CENTRAL MISSMAGHOIMES DBAMississippi Magnolia, LLC",
+        "phone": "6622687928",
+        "email": "hello@mississippimagnolia.com"
+      },
+      "mlsName": "MLSUnited",
+      "mlsNumber": "4164343",
+      "history": [
+        {
+          "date": "2026-10-02",
+          "event": "Sale Listing",
+          "price": 399900,
+          "daysOnMarket": 86
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "403-Russell-St,-Lot-303,-Starkville,-MS-39759",
+      "address": "403 Russell St, Lot 303, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.459064,
+      "longitude": -88.805992,
+      "price": 399900,
+      "status": "Active",
+      "listingType": "New Construction",
+      "propertyType": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFootage": 700,
+      "yearBuilt": 2025,
+      "listedDate": "2026-10-05T00:00:00.000Z",
+      "daysOnMarket": 83,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Kay Kennedy Regimbal",
+        "phone": "6625461769",
+        "email": "kay@mississippimagnolia.com",
+        "website": "http://www.mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "CENTRAL MISSMAGHOIMES DBAMississippi Magnolia, LLC",
+        "phone": "6622687928",
+        "email": "hello@mississippimagnolia.com"
+      },
+      "mlsName": "MLSUnited",
+      "mlsNumber": "4164597",
+      "history": [
+        {
+          "date": "2026-10-05",
+          "event": "Sale Listing",
+          "price": 399900,
+          "daysOnMarket": 83
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "403-Russell-St,-Lot-306,-Starkville,-MS-39759",
+      "address": "403 Russell St, Lot 306, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.459064,
+      "longitude": -88.805992,
+      "price": 399900,
+      "status": "Active",
+      "listingType": "New Construction",
+      "propertyType": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "squareFootage": 700,
+      "yearBuilt": 2025,
+      "listedDate": "2026-10-05T00:00:00.000Z",
+      "daysOnMarket": 83,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Kay Kennedy Regimbal",
+        "phone": "6625461769",
+        "email": "kay@mississippimagnolia.com",
+        "website": "http://www.mississippimagnolia.com"
+      },
+      "listingOffice": {
+        "name": "CENTRAL MISSMAGHOIMES DBAMississippi Magnolia, LLC",
+        "phone": "6622687928",
+        "email": "hello@mississippimagnolia.com"
+      },
+      "mlsName": "MLSUnited",
+      "mlsNumber": "4164603",
+      "history": [
+        {
+          "date": "2026-10-05",
+          "event": "Sale Listing",
+          "price": 399900,
+          "daysOnMarket": 83
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "Carver-Dr,-Starkville,-MS-39759",
+      "address": "Carver Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.473585,
+      "longitude": -88.823513,
+      "price": 100000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Land",
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": null,
+      "yearBuilt": null,
+      "listedDate": "2026-10-09T00:00:00.000Z",
+      "daysOnMarket": 79,
+      "lotSize": 10890,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Teresa Brooks",
+        "phone": "6624180022",
+        "email": "tbrooks15@hotmail.com",
+        "website": "http://www.teresabrooks.net"
+      },
+      "listingOffice": {
+        "name": "STARKVILLE PROPERTIES",
+        "phone": "6623240037",
+        "email": "homes@starkvillepropertiesms.com",
+        "website": "http://www.starkvillepropertiesms.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2315",
+      "history": [
+        {
+          "date": "2023-11-20",
+          "event": "Sale Listing",
+          "price": 369000,
+          "daysOnMarket": 362
+        },
+        {
+          "date": "2026-10-09",
+          "event": "Sale Listing",
+          "price": 100000,
+          "daysOnMarket": 79
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "Oak-St,-Starkville,-MS-39759",
+      "address": "Oak St, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.473095,
+      "longitude": -88.818803,
+      "price": 185000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Land",
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": null,
+      "yearBuilt": null,
+      "listedDate": "2026-10-09T00:00:00.000Z",
+      "daysOnMarket": 79,
+      "lotSize": 74488,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Teresa Brooks",
+        "phone": "6624180022",
+        "email": "tbrooks15@hotmail.com",
+        "website": "http://www.teresabrooks.net"
+      },
+      "listingOffice": {
+        "name": "STARKVILLE PROPERTIES",
+        "phone": "6623240037",
+        "email": "homes@starkvillepropertiesms.com",
+        "website": "http://www.starkvillepropertiesms.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2316",
+      "history": [
+        {
+          "date": "2026-10-09",
+          "event": "Sale Listing",
+          "price": 185000,
+          "daysOnMarket": 79
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "104-Freeman-Ave,-Starkville,-MS-39759",
+      "address": "104 Freeman Ave, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.471825,
+      "longitude": -88.816862,
+      "price": 229500,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "squareFootage": 1465,
+      "yearBuilt": 1955,
+      "listedDate": "2026-10-26T00:00:00.000Z",
+      "daysOnMarket": 62,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Kerri Mathews",
+        "phone": "6624352686",
+        "email": "kerri.mathews@erastarkville.com",
+        "website": "https://erastarkville.com/directory/agents/kerri-mathews"
+      },
+      "listingOffice": {
+        "name": "ERA TOWN & CAMPUS REALTY",
+        "phone": "6626156077",
+        "email": "office@erastarkville.com",
+        "website": "http://www.erastarkville.com/"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2432",
+      "history": [
+        {
+          "date": "2026-10-26",
+          "event": "Sale Listing",
+          "price": 229500,
+          "daysOnMarket": 62
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "290-Russell-St,-Apt-115,-Starkville,-MS-39759",
+      "address": "290 Russell St, Apt 115, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.458854,
+      "longitude": -88.807225,
+      "price": 400000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Condo",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "squareFootage": 843,
+      "yearBuilt": 2016,
+      "listedDate": "2026-10-12T00:00:00.000Z",
+      "daysOnMarket": 76,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Madalyn Mcbride",
+        "phone": "6627698777",
+        "email": "madalynmcbride.realtor@gmail.com"
+      },
+      "listingOffice": {
+        "name": "McBride & Co. Real Estate",
+        "phone": "6623411000",
+        "email": "audrey@audreymcbride.com",
+        "website": "http://www.mcbrideandco.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2328",
+      "history": [
+        {
+          "date": "2026-10-12",
+          "event": "Sale Listing",
+          "price": 400000,
+          "daysOnMarket": 76
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950401",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "519-MS-182,-Starkville,-MS-39759",
+      "address": "519 MS 182, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.463778,
+      "longitude": -88.82987,
+      "price": 280000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 2236,
+      "yearBuilt": 1951,
+      "listedDate": "2026-10-20T00:00:00.000Z",
+      "daysOnMarket": 68,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Brady Richardson",
+        "phone": "6624188791",
+        "email": "brady@tomsmithland.com"
+      },
+      "listingOffice": {
+        "name": "TOM SMITH LAND AND HOMES",
+        "phone": "6622686333",
+        "email": "info@tomsmithland.com",
+        "website": "http://www.tomsmithlandandhomes.com/"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2397",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "event": "Sale Listing",
+          "price": 280000,
+          "daysOnMarket": 68
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-12-11",
+      "lastPriceChange": null
+    },
+    {
+      "id": "101-Caldwell-St,-Apt-2,-Starkville,-MS-39759",
+      "address": "101 Caldwell St, Apt 2, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.46442,
+      "longitude": -88.812386,
+      "price": 355000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Condo",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "squareFootage": 806,
+      "yearBuilt": 1970,
+      "listedDate": "2026-11-09T00:00:00.000Z",
+      "daysOnMarket": 48,
+      "lotSize": 436,
+      "hoaFee": 208,
+      "listingAgent": {
+        "name": "Julie Bishop",
+        "phone": "6016249292",
+        "email": "julie.bishop@crye-leike.com",
+        "website": "juliebishop.crye-leike.com"
+      },
+      "listingOffice": {
+        "name": "Crye-Leike",
+        "phone": "6019395160",
+        "email": "lynette@crye-leike.com"
+      },
+      "mlsName": "MLSUnited",
+      "mlsNumber": "4167843",
+      "history": [
+        {
+          "date": "2026-04-22",
+          "event": "Sale Listing",
+          "price": 367500,
+          "daysOnMarket": 186
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Sale Listing",
+          "price": 355000,
+          "daysOnMarket": 48
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "112-W-Gillespie-St,-Unit-A,-Starkville,-MS-39759",
+      "address": "112 W Gillespie St, Unit A, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.45847,
+      "longitude": -88.817832,
+      "price": 329500,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Condo",
+      "bedrooms": 2,
+      "bathrooms": 1.5,
+      "squareFootage": 1076,
+      "yearBuilt": 2000,
+      "listedDate": "2026-10-26T00:00:00.000Z",
+      "daysOnMarket": 62,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Tanner Dolan"
+      },
+      "listingOffice": {
+        "name": "SWOOPE REAL ESTATE",
+        "phone": "6623270123",
+        "email": "tdolan@swooperepm.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2437",
+      "history": [
+        {
+          "date": "2026-10-26",
+          "event": "Sale Listing",
+          "price": 329500,
+          "daysOnMarket": 62
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "112-W-Gillespie-St,-Unit-C,-Starkville,-MS-39759",
+      "address": "112 W Gillespie St, Unit C, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.45847,
+      "longitude": -88.817832,
+      "price": 349500,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Condo",
+      "bedrooms": 2,
+      "bathrooms": 2.5,
+      "squareFootage": 1192,
+      "yearBuilt": 2000,
+      "listedDate": "2026-10-27T00:00:00.000Z",
+      "daysOnMarket": 61,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Tanner Dolan"
+      },
+      "listingOffice": {
+        "name": "SWOOPE REAL ESTATE",
+        "phone": "6623270123",
+        "email": "tdolan@swooperepm.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2446",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "event": "Sale Listing",
+          "price": 349500,
+          "daysOnMarket": 61
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-11-17",
+      "lastPriceChange": null
+    },
+    {
+      "id": "124-Doctor-Douglas-L-Conner-Dr,-Starkville,-MS-39759",
+      "address": "124 Doctor Douglas L Conner Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.465157,
+      "longitude": -88.816679,
+      "price": 350000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Land",
+      "bedrooms": null,
+      "bathrooms": null,
+      "squareFootage": null,
+      "yearBuilt": null,
+      "listedDate": "2026-12-03T00:00:00.000Z",
+      "daysOnMarket": 24,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Shareka M Jefferson",
+        "phone": "6628894789",
+        "email": "sjefferson@innovationswr.com",
+        "website": "http://shareka-jefferson.innovationswr.com"
+      },
+      "listingOffice": {
+        "name": "WEICHERT, REALTORS INNOVATIONS (BOF)",
+        "phone": "6018241140",
+        "email": "clay@innovationswr.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2665",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "event": "Sale Listing",
+          "price": 350000,
+          "daysOnMarket": 24
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-12-03",
+      "lastPriceChange": null
+    },
+    {
+      "id": "2204-Pin-Oak-Dr,-Starkville,-MS-39759",
+      "address": "2204 Pin Oak Dr, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.454252,
+      "longitude": -88.838258,
+      "price": 399000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 2117,
+      "yearBuilt": 1962,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 15,
+      "lotSize": 13300,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Michelle Mcgill",
+        "phone": "6622517417",
+        "email": "michellemcgill@themcgillgroup.ms",
+        "website": "https://www.themcgillgroup.ms"
+      },
+      "listingOffice": {
+        "name": "Real Broker, LLC - MS",
+        "phone": "2284715211",
+        "email": "msbroker@therealbrokerage.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2730",
+      "history": [
+        {
+          "date": "2025-06-04",
+          "event": "Sale Listing",
+          "price": 325000,
+          "daysOnMarket": 13
+        },
+        {
+          "date": "2026-12-12",
+          "event": "Sale Listing",
+          "price": 399000,
+          "daysOnMarket": 15
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-12-14",
+      "lastPriceChange": null
+    },
+    {
+      "id": "7-Pontotoc-St,-Starkville,-MS-39759",
+      "address": "7 Pontotoc St, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.485012,
+      "longitude": -88.824119,
+      "price": 269799,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "squareFootage": 1440,
+      "yearBuilt": 1970,
+      "listedDate": "2026-12-04T00:00:00.000Z",
+      "daysOnMarket": 23,
+      "lotSize": null,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Jerome Nettles",
+        "phone": "6626156077",
+        "email": "jerome.nettles@era.com",
+        "website": "https://www.era.com/agent/jerome.nettles@era.com"
+      },
+      "listingOffice": {
+        "name": "ERA TOWN & CAMPUS REALTY",
+        "phone": "6626156077",
+        "email": "office@erastarkville.com",
+        "website": "http://www.erastarkville.com/"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2683",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "event": "Sale Listing",
+          "price": 269799,
+          "daysOnMarket": 23
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950300",
+      "source": "rentcast",
+      "firstSeen": "2026-12-05",
+      "lastPriceChange": null
+    },
+    {
+      "id": "502-Spruce-Ln,-Starkville,-MS-39759",
+      "address": "502 Spruce Ln, Starkville, MS 39759",
+      "city": "Starkville",
+      "state": "MS",
+      "zipCode": "39759",
+      "county": "Oktibbeha",
+      "latitude": 33.457016,
+      "longitude": -88.838699,
+      "price": 395000,
+      "status": "Active",
+      "listingType": "Standard",
+      "propertyType": "Single Family",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "squareFootage": 1809,
+      "yearBuilt": 1968,
+      "listedDate": "2026-12-12T00:00:00.000Z",
+      "daysOnMarket": 15,
+      "lotSize": 16553,
+      "hoaFee": null,
+      "listingAgent": {
+        "name": "Michelle Mcgill",
+        "phone": "6622517417",
+        "email": "michellemcgill@themcgillgroup.ms",
+        "website": "https://www.themcgillgroup.ms"
+      },
+      "listingOffice": {
+        "name": "Real Broker, LLC - MS",
+        "phone": "2284715211",
+        "email": "msbroker@therealbrokerage.com"
+      },
+      "mlsName": "GoldenTriangle",
+      "mlsNumber": "26-2728",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "event": "Sale Listing",
+          "price": 395000,
+          "daysOnMarket": 15
+        }
+      ],
+      "inOpportunityZone": true,
+      "opportunityZoneTract": "28105950500",
+      "source": "rentcast",
+      "firstSeen": "2026-12-12",
+      "lastPriceChange": null
+    }
+  ]
+}
